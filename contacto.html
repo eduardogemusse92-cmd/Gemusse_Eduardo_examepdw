@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto - SIGEP-MZ</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <header>
+    <h1>SIGEP-MZ</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="sobre.html">Sobre nós</a>
+      <a href="servicos.html">Serviços</a>
+      <a class="activo" href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+  <main>
+    <section class="caixa">
+      <div class="com-foto">
+        <img class="foto-lateral" src="img/estudante-candidatura.jpg" alt="Estudante a ler o seu currículo no portátil, no campus da universidade">
+        <div>
+      <h2>Candidatura a estágio</h2>
+      
+      <p>Preenche os teus dados e escolhe a vaga. Todos os campos são obrigatórios.</p>
+        </div>
+      </div>
+      <form id="formCandidatura" action="contacto.html" method="get">
+        <h3>Dados pessoais</h3>
+        <label for="nome">Nome completo:</label>
+        <input type="text" id="nome" name="nome" placeholder="O teu nome completo">
+
+        <label for="nascimento">Data de nascimento:</label>
+        <input type="date" id="nascimento" name="nascimento">
+
+        <p>Género:</p>
+        <div class="opcao">
+          <input type="radio" id="masculino" name="genero" value="Masculino">
+          <label for="masculino">Masculino</label>
+          <input type="radio" id="feminino" name="genero" value="Feminino">
+          <label for="feminino">Feminino</label>
+        </div>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="exemplo@email.com">
+
+        <label for="telefone">Telefone (9 dígitos):</label>
+        <input type="tel" id="telefone" name="telefone" placeholder="841234567">
+
+        <label for="provincia">Província onde vives:</label>
+        <select id="provincia" name="provincia">
+          <option value="">Escolhe...</option>
+          <option>Maputo</option>
+          <option>Gaza</option>
+          <option>Inhambane</option>
+          <option>Sofala</option>
+          <option>Manica</option>
+          <option>Tete</option>
+          <option>Zambézia</option>
+          <option>Nampula</option>
+          <option>Cabo Delgado</option>
+          <option>Niassa</option>
+        </select>
+
+        <h3>Dados académicos</h3>
+        <label for="instituicao">Instituição de ensino:</label>
+        <input type="text" id="instituicao" name="instituicao" placeholder="Ex.: Universidade Licungo">
+
+        <label for="curso">Curso:</label>
+        <input type="text" id="curso" name="curso" placeholder="Ex.: Informática">
+
+        <label for="ano">Ano de frequência (1 a 5):</label>
+        <input type="number" id="ano" name="ano" min="1" max="5">
+
+        <h3>Estágio</h3>
+        <label for="vaga">Vaga:</label>
+        <select id="vaga" name="vaga">
+          <option value="">Escolhe...</option>
+        </select>
+
+        <label for="data">Data de início pretendida:</label>
+        <input type="date" id="data" name="data">
+
+        <label for="carta">Carta de motivação:</label>
+        <textarea id="carta" name="carta" rows="4"></textarea>
+        <p id="contaCarta"></p>
+
+        <div class="opcao">
+          <input type="checkbox" id="declaracao" name="declaracao">
+          <label for="declaracao">Declaro que os dados são verdadeiros.</label>
+        </div>
+
+        <button type="submit" class="botao">Enviar candidatura</button>
+      </form>
+      <p id="mensagem"></p>
+    </section>
+    <section class="caixa">
+      <h2>Candidaturas registadas</h2>
+      <p id="contador"></p>
+      <table>
+        <thead>
+          <tr><th>Nome</th><th>Curso</th><th>Vaga</th><th>Início</th></tr>
+        </thead>
+        <tbody id="corpoCand"></tbody>
+      </table>
+      <button type="button" id="btnApagar" class="botao">Apagar lista</button>
+    </section>
+    <section class="caixa">
+      <h2>Contactos</h2>
+      <ul>
+        <li>Email: sigep@exemplo.co.mz</li>
+        <li>Telefone: 84 000 0000</li>
+        <li>Local: Beira, Sofala</li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <p>© 2026 SIGEP-MZ | Sistema de Gestão de Estágios Profissionais em Moçambique | Todos os direitos reservados</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
