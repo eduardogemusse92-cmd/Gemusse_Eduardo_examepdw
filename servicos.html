@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Serviços - SIGEP-MZ</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <header>
+    <h1>SIGEP-MZ</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="sobre.html">Sobre nós</a>
+      <a class="activo" href="servicos.html">Serviços</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+  <main>
+    <section class="caixa">
+      <div class="com-foto">
+        <img class="foto-lateral" src="img/empresa-recrutamento.jpg" alt="Recrutadora a ler o currículo de um candidato">
+        <div>
+      <h2>Vagas de estágio</h2>
+      
+      <p>Pesquisa por nome, ou escolhe a área e a província e clica em Filtrar. As vagas são ilustrativas, criadas para demonstração, e não representam ofertas reais das empresas.</p>
+        </div>
+      </div>
+      <div id="filtros">
+        <label for="pesquisa">Pesquisar:</label>
+        <input type="text" id="pesquisa" placeholder="vaga ou empresa">
+        <label for="filtroArea">Área:</label>
+        <select id="filtroArea">
+          <option value="">Todas</option>
+          <option>Informática</option>
+          <option>Contabilidade</option>
+          <option>Engenharia</option>
+          <option>Saúde</option>
+          <option>Educação</option>
+          <option>Transportes e Logística</option>
+        </select>
+        <label for="filtroProv">Província:</label>
+        <select id="filtroProv">
+          <option value="">Todas</option>
+          <option>Sofala</option>
+          <option>Maputo</option>
+          <option>Manica</option>
+          <option>Zambézia</option>
+          <option>Nampula</option>
+          <option>Tete</option>
+          <option>Gaza</option>
+        </select>
+        <button type="button" id="btnFiltrar" class="botao">Filtrar</button>
+        <button type="button" id="btnLimparFiltro" class="botao">Limpar</button>
+      </div>
+      <p id="contadorVagas"></p>
+      <table>
+        <thead>
+          <tr><th>Vaga</th><th>Empresa</th><th>Área</th><th>Província</th><th>Duração</th><th>Candidatura</th></tr>
+        </thead>
+        <tbody id="corpoVagas"></tbody>
+      </table>
+    </section>
+    <section class="caixa">
+      <h2>Como te candidatas</h2>
+      <ol>
+        <li>Escolhe uma vaga na tabela.</li>
+        <li>Clica em "Candidatar-me": a vaga já aparece escolhida na página Contacto.</li>
+        <li>Preenche o formulário de candidatura e envia.</li>
+      </ol>
+    </section>
+  </main>
+  <footer>
+    <p>© 2026 SIGEP-MZ | Sistema de Gestão de Estágios Profissionais em Moçambique | Todos os direitos reservados</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
